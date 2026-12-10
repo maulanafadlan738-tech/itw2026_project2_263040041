@@ -13,12 +13,14 @@ Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan 
 ## Client brief
 
 ## Desain 
-- Palet Warna   : 
-- Font          :
+- Palet Warna   : Kuning dan putih dominan
+- Font          : putih
 
 ## Kredit aset
 - Foto hero oleh
 
 ## AI Log
-
+| Tanggal   | Tool  | Untuk apa        | Yang saya ambil                        |
+|-----------|-------|------------------|----------------------------------------|
+|2026-12-10 |ChatGPT|Referensi Layout  |Navigasi dan Layout                     |
 ## Bonus yang di klaim
