@@ -13,8 +13,8 @@ Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan 
 ## Client brief
 
 ## Desain 
-- Palet Warna   : Kuning dan putih dominan
-- Font          : putih
+- Palet Warna   : Kuning dan putih dominan, karena produk dari client mempunyai pallet warna kuning
+- Font          : putih, karena cocok agar font lebih terlihat
 
 ## Kredit aset
 - Foto hero oleh
