@@ -23,4 +23,8 @@ Website ini merupakan tugas yang Harus di penuhi dalam mata kuliah Internet dan 
 | Tanggal   | Tool  | Untuk apa        | Yang saya ambil                        |
 |-----------|-------|------------------|----------------------------------------|
 |2026-12-10 |ChatGPT|Referensi Layout  |Navigasi dan Layout                     |
+|-----------|-------|------------------|----------------------------------------|
+|2026-13-10 |ChatGPT|Grid dan flex     |Grid dan Flex                           |
+|-----------|-------|------------------|----------------------------------------|
+|2026-13-10 |ChatGPT|Navigasi Antar HTML|Semua HTML Bisa Saling Terhubung       |
 ## Bonus yang di klaim
