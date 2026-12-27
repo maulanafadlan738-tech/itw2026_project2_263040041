@@ -30,5 +30,115 @@
             </nav>
         </div>
     </header>
+
+
+    <!-- BUAT MAIN -->
+     <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>Pesan Menu &amp; Ayam Dea</h1>
+                <p>Isi formulir di bawah ini untuk memesan makanan atau konsultasi paket acar.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container pesan-grid">
+                <!-- Buat form pemesanan (isinya ada (select, radion, checkbox, textarea)) -->
+                 <div class="card">
+                    <h2>Formulir Pemesanan</h2>
+                    <form action="#" method="post" class="order-form">
+                        <div class="form-group">
+                            <label for="nama">Nama Pemesanan</label>
+                            <input type="text" id="nama" name="nama" placeholder="Contoh: Dea" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telepon">Nomor WhatsApp / Telepon</label>
+                            <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 08123456780" autocomplete="tel" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Pengambilan / Pengantaran</label>
+                            <input type="date" id="tanggal" name="tanggal" required>
+                        </div>
+
+                        <div class="from-group">
+                            <label for="paket">Pilih Paket Menu</label>
+                            <select name="paket" id="paket" required>
+                                <option value="">-- Pilih Paket Ayam Goreng --</option>
+                                <option value="Kremes-komplit">Paket Ayam Lorem ipsum dolor sit amet. (Rp 22.000)</option>
+                                <option value="Kremes-komplit">Paket Ayam Lorem ipsum dolor sit amet. (Rp 22.000)</option>
+                                <option value="Kremes-komplit">Paket Ayam Lorem ipsum dolor sit amet. (Rp 22.000)</option>
+                                <option value="Kremes-komplit">Paket Ayam Lorem ipsum dolor sit amet. (Rp 22.000)</option>
+                                <option value="Kremes-komplit">Paket Ayam Lorem ipsum dolor sit amet. (Rp 22.000)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="jumlah">Jumlah Porsi / Kotak</label>
+                            <input type="number" id="jumlah" name="jumlah" min="1" max="500" value="1" required>
+                        </div>
+
+                        <!-- BAGIAN RADIO BUTTON -->
+                         <fieldset class="form-fieldset">
+                            <legend>Metode Pengambilan</legend>
+                            <label class="choice-label">
+                                <input type="radio" name="metode" value="ambil" checked required>
+                                <span>Ambil Sendiri di Warung</span>
+                            </label>
+                            <label class="choice-label">
+                                <input type="radio" name="metode" value="antar" required>
+                                <span>Pesan Antar (Area Bandung)</span>
+                            </label>
+                         </fieldset>
+
+                         <!-- buat checkbox -->
+                          <fieldset class="form-fieldset">
+                            <legend>Tambahan &amp; Pelengkap (Opsional)</legend>
+                            <label class="choice-label">
+                                <input type="checkbox" name="ekstra[]" value="kremesan">
+                                <span>Ekstra Kremesan (+Rp 3.000)</span>
+                            </label>
+                            <label class="choice-label">
+                                <input type="checkbox" name="ekstra[]" value="sambal">
+                                <span>Ekstra Sambal (+Rp 3.000)</span>
+                            </label>
+                            <label class="choice-label">
+                                <input type="checkbox" name="ekstra[]" value="tahu-tempe">
+                                <span>Tambah Tahu &amp; Tempe (+Rp 4.000)</span>
+                            </label>
+                          </fieldset>
+
+                          <!-- TEXT AREA -->
+                           <div class="form-group">
+                            <label for="catatan">Alamat Pengantaran &amp; Catatan Pesanan</label>
+                            <textarea name="catatan" id="catatan" rows="4" placeholder="Tulis alamat lengkap (Jika pesan antar), pilihan potongan dada/paha, atau tingkat kepedasan..." required></textarea>
+                           </div>
+
+                           <button type="submit" class="btn btn-primary">Kirim Pesanan</button>
+                    </form>
+                 </div>
+
+                 <!-- INFO KONTAK & NOTESSSS -->
+                  <aside class="card">
+                    <h2>Info Pemesanan</h2>
+                    <ul class="info-list">
+                        <li><strong>Konfirmasi cepat:</strong> Pesanan di atas 20 kotak mohon dipesan minimal H-1 agar persiapan bahan lebih maksimal.</li>
+                        <li><strong>Potongan Ayama:</strong> Bisa request bagian dada atau paha pada kolom catatan sesuai ketersediaan stok harian.</li>
+                        <li><strong>Lokasi Warung: Jl Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, voluptates.</strong></li>
+                        <li><strong>WhatsApp Admin:</strong> 081234567890</li>
+                    </ul>
+                  </aside>
+            </div>
+        </section>
+     </main>
+
+     <!-- BUAT FOOTER -->
+      <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil praesentium fuga nam iusto fugiat voluptates dolorem hic esse explicabo enim!</p>
+            <p>Jl. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias, consectetur.</p>
+        </div>
+      </footer>
 </body>
 </html>
