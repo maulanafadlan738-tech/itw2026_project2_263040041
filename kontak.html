@@ -3,13 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pesan &amp; Kontak | Ayam Dea</title>
+    <meta name="description" content="Formulir pemesanan makanan, nasi kotak, dan informasi kontak resmi Ayam Geprek DDSC.">
+    <title>Pesan &amp; Kontak | Ayam Geprek DDSC</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     
     <header class="header">
         <div class="container header-inner">
-            <a href="index.html" class="brand">Ayam Goreng <span>Dea</span></a>
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Logo Ayam Goreng Geprek DDSC" width="44" height="44" class="brand-logo">
+                <span class="brand-text">Ayam Geprek <span class="brand-accent">DDSC</span></span></a>
 
             <input type="checkbox" id="menu-toggle" class="menu-toggle">
             <label for="menu-toggle" class="hamburger">
@@ -21,11 +26,11 @@
 
             <nav class="nav" aria-label="Navigasi Utama">
                 <ul>
-                    <li><a href="index.html"></a></li>
-                    <li><a href="menu.html"></a></li>
-                    <li><a href="tentang.html"></a></li>
-                    <li><a href="galeri.html"></a></li>
-                    <li><a href="kontak.html"></a></li>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="kontak.html" class="active">Kontak</a></li>
                 </ul>
             </nav>
         </div>
@@ -36,8 +41,8 @@
      <main>
         <section class="page-banner">
             <div class="container">
-                <h1>Pesan Menu &amp; Ayam Dea</h1>
-                <p>Isi formulir di bawah ini untuk memesan makanan atau konsultasi paket acar.</p>
+                <h1>Pesan Menu &amp; Kontak</h1>
+                <p>Isi formulir di bawah ini untuk memesan makanan atau konsultasi paket acara.</p>
             </div>
         </section>
 
@@ -48,7 +53,7 @@
                     <h2>Formulir Pemesanan</h2>
                     <form action="#" method="post" class="order-form">
                         <div class="form-group">
-                            <label for="nama">Nama Pemesanan</label>
+                            <label for="nama">Nama Pemesan</label>
                             <input type="text" id="nama" name="nama" placeholder="Contoh: Dea" autocomplete="name" required>
                         </div>
 
@@ -124,8 +129,9 @@
                     <h2>Info Pemesanan</h2>
                     <ul class="info-list">
                         <li><strong>Konfirmasi cepat:</strong> Pesanan di atas 20 kotak mohon dipesan minimal H-1 agar persiapan bahan lebih maksimal.</li>
-                        <li><strong>Potongan Ayama:</strong> Bisa request bagian dada atau paha pada kolom catatan sesuai ketersediaan stok harian.</li>
-                        <li><strong>Lokasi Warung: Jl Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, voluptates.</strong></li>
+                        <li><strong>Request Bagian Ayam &amp; Level:</strong> Tulis Pilihan dada/paha dan level pedas di kolom catatan.</li>
+                        <li><strong>Lokasi Warung: Jl. Sodong Hilir, Kp. Mekar Pananjung, Kertajaya, Padalarang, Bandung Barat</strong></li>
+                        <li><strong>Jam Operasional:</strong> Setiap hari, pukul 07.00-21.00 WIB</li>
                         <li><strong>WhatsApp Admin:</strong> 081234567890</li>
                     </ul>
                   </aside>
@@ -136,8 +142,8 @@
      <!-- BUAT FOOTER -->
       <footer class="footer">
         <div class="container footer-inner">
-            <p>&copy; 2026 Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil praesentium fuga nam iusto fugiat voluptates dolorem hic esse explicabo enim!</p>
-            <p>Jl. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias, consectetur.</p>
+            <p class="footer-brand">Ayam Geprek DDSC</p>
+            <p>&copy; 2027 Ayam Geprek DDSC. Jl. Sodong Hilir, Kp. Mekar Pananjung, kertajaya, Padalarang, Bandung Barat &bull; Buka setiap hari, pukul 07.00-21.00 WIB</p>
         </div>
       </footer>
 </body>
